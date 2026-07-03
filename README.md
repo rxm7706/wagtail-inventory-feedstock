@@ -9,6 +9,8 @@ Package license: CC0-1.0
 
 Summary: Wagtail report to filter pages by block content
 
+Development: https://github.com/cfpb/wagtail-inventory
+
 Current build status
 ====================
 
